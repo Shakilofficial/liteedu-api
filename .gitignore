@@ -3,4 +3,7 @@
 /uploads
 .vercel
 /dist
+
+# env files
+!.env.example
 config.bat
