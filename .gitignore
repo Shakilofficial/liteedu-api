@@ -3,3 +3,8 @@
 /uploads
 .vercel
 /dist
+
+# env files
+.env
+.env.*
+!.env.example
